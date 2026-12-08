@@ -52,7 +52,7 @@ Key goals:
 
 Frontend Website:
 
-👉 https://pranavdagade7.github.io/smart-waste-classification/
+👉 https://smart-waste-classification-w9sm.onrender.com
 
 AI Model Application:
 
