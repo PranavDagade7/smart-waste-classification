@@ -8,12 +8,12 @@ AI-powered Waste Classification System designed to identify and classify waste i
 
 This project uses Artificial Intelligence and Computer Vision to analyze waste images and predict whether the waste is organic or recyclable. Using a trained deep learning model, the system classifies uploaded images and displays the predicted category with a confidence score.
 
-Key goals:
+**Key goals:**
 
-✅ Automatically classify waste images  
-✅ Identify organic and recyclable waste  
-✅ Support proper waste segregation  
-✅ Promote recycling and environmental sustainability  
+- ✅ Automatically classify waste images
+- ✅ Identify organic and recyclable waste
+- ✅ Support proper waste segregation
+- ✅ Promote recycling and environmental sustainability
 
 ---
 
@@ -24,7 +24,7 @@ Key goals:
 - Deep learning using MobileNetV2
 - Image upload and prediction
 - Confidence score for predictions
-- Interactive Gradio web interface
+- Interactive web interface
 - Modern and responsive frontend UI
 
 ---
@@ -50,22 +50,7 @@ Key goals:
 
 ## 🚀 Live Demo
 
-Frontend Website:
-
-👉 https://smart-waste-classification-w9sm.onrender.com
-
-AI Model Application:
-
-👉 https://c0f3493d41575465ff.gradio.live
-
-
----
-
-## ▶️ Run AI Model (Google Colab)
-
-Click below to open your Google Colab notebook:
-
-👉 Add your Google Colab notebook link here.
+👉 **[Smart Waste Classification – Try Live Demo](https://smart-waste-classification-w9sm.onrender.com)**
 
 ---
 
@@ -103,7 +88,7 @@ Click below to open your Google Colab notebook:
 
 ## 👨‍💻 Author
 
-Pranav Dagade
+**Pranav Dagade**
 
 ---
 
