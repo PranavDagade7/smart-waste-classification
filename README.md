@@ -23,6 +23,7 @@ This project uses Artificial Intelligence and Computer Vision to analyze waste i
 - Organic and recyclable waste detection
 - Deep learning using MobileNetV2
 - Image upload and prediction
+- Live camera feature to capture waste images for classification
 - Confidence score for predictions
 - Interactive web interface
 - Modern and responsive frontend UI
@@ -56,7 +57,7 @@ This project uses Artificial Intelligence and Computer Vision to analyze waste i
 
 ## ⚙️ How It Works
 
-1. The user uploads an image of waste.
+1. The user uploads an image of waste or captures one using the live camera option.
 2. The image is resized and preprocessed.
 3. The trained MobileNetV2 model analyzes the image.
 4. The system predicts whether the waste is Organic or Recyclable.
@@ -77,12 +78,13 @@ This project uses Artificial Intelligence and Computer Vision to analyze waste i
 
 ## 📈 Future Improvements
 
+- **Multiple Waste Detection:** Allow users to upload images containing multiple waste items and identify each item.
+- **Automatic Waste Counting:** Calculate and display the total number of organic and recyclable items separately.
+- **Waste Segregation Summary:** Provide a clear summary showing the count of organic and recyclable waste.
+- **Smart Recommendations:** Suggest appropriate disposal methods, recycling tips, and ways to manage each identified waste category.
 - Classification of additional waste categories
-- Real-time waste detection using a camera
-- Integration with smart waste bins
 - Mobile application development
 - Cloud deployment and API integration
-- Recommendations for proper waste disposal
 
 ---
 
